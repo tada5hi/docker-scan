@@ -51,7 +51,7 @@
         "@swc/core": "^1.16.30",
         "@tada5hi/eslint-config": "^3.3.1",
         "@tada5hi/tsconfig": "^0.5.1",
-        "@types/node": "^24.10.1",
+        "@types/node": "^26.6.11",
         "@vitest/coverage-v8": "^5.1.2",
         "cross-env": "^7.0.3",
         "eslint": "^10.16.0",
