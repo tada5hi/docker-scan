@@ -48,7 +48,7 @@
     ],
     "license": "MIT",
     "devDependencies": {
-        "@swc/core": "^1.7.26",
+        "@swc/core": "^1.16.30",
         "@tada5hi/eslint-config": "^3.3.1",
         "@tada5hi/tsconfig": "^0.5.1",
         "@types/node": "^24.10.1",
